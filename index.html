@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giridharan - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo_dark.png" alt="logo" class="logo">
+        </a>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm<br>GIRIDHARAN K</h1>
+            <p class="typing">Design. Code. Create</p>
+        </div>
+        <img src="img/user.png" alt="user">
+    </section>
+    <section class="about">
+        <div class="col">
+            <h2>About<br>Giridharan</h2>
+            <p>Outside the classroom, I love programming and
+                building electronics projects. Experimenting with
+                circuits and code is how I learn best and turn ideas
+                into things that work.</p>
+        </div>
+        <div class="col">
+            <p>I'm a third-year B.E. Mechatronics Engineering
+                student with a passion for software and technology.
+                I work with VS Code, Android Studio and Unity, and
+                I'm part of team Rootkrafz. I'm open to job
+                opportunities and freelance projects.</p>
+            <img src="img/team.jpg" alt="team">
+        </div>
+    </section>
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="gallery">
+            <img src="img/frontend.jpg" alt="project1">
+            <img src="img/esc.jpg" alt="project2" class="tall">
+            <img src="img/automation.png" alt="project3">
+            <img src="img/backend.png" alt="project4">
+            <img src="img/ai.jpg" alt="project5">
+        </div>
+    </section>
+    <section class="case blue">
+        <div class="case-head">
+            <h2>Volume Controller</h2>
+            <span class="tag">Electronics</span>
+        </div>
+
+        <div class="case-body">
+            <div class="card">
+                <h3>01 Background</h3>
+                <p>Multi-channel amplifiers need a simple way to
+                    control the volume of all six channels.</p>
+                <h3>02 Solution</h3>
+                <p>A digital volume controller where an Arduino
+                    drives a PT2258 IC to adjust 6 audio channels.</p>
+            </div>
+            <img src="img/android.png" alt="case-img">
+        </div>
+    </section>
+
+    <section class="case lavender">
+        <div class="case-head">
+            <h2>Smart Switch Box</h2>
+            <span class="tag">Iot</span>
+        </div>
+
+        <div class="case-body">
+            <div class="card">
+                <h3>01 Background</h3>
+                <p>Using ordinary switches means walking over to
+                    them, which isn't always convenient.</p>
+                <h3>02 Solution</h3>
+                <p>I built a switch box that is controlled from a
+                    mobile application, so devices can be switched on
+                    and off from a phone.</p>
+            </div>
+            <img src="img/android.png" alt="case-img">
+        </div>
+    </section>
+
+    <section class="case blue">
+        <div class="case-head">
+            <h2>Smart Energy Monitor</h2>
+            <span class="tag">Smart Home</span>
+        </div>
+
+        <div class="case-body">
+            <div class="card">
+                <h3>01 Background</h3>
+                <p>Households often learn how much power they used
+                    only when the bill arrives.</h3>
+                <h3>02 Solution</h3>
+                <p>A system that monitors home electricity
+                    consumption, helping users track their usage.</p>
+            </div>
+            <img src="img/android.png" alt="case-img">
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="service-left">
+            <h2>Services</h2>
+            <img src="img/services.jpg" alt="services">
+        </div>
+
+        <ul class="service-list">
+            <li>Web Design</li>
+            <li>Web Development</li>
+            <li>UI/UX Design</li>
+            <li>Video Editing</li>
+        </ul>
+    </section>
+
+    <footer>
+        <section class="footer">
+            <div class="footer-top">
+                <strong>Giridharan</strong>
+                <a href="#">WORK WITH ME</a>
+            </div>
+
+            <div class="footer-card">
+                <h2>Let's<br>get started.</h2>
+                <address>
+                    <a href="mailto:giridharan6032@gmail.com"><i class="fa-solid fa-envelope"></i> giridharan6032@gmail.com</a><br>
+                    <a href="tel:+919489875344"><i class="fa-solid fa-mobile"></i> +91 9489875344</a><br>
+                    <i class="fa-solid fa-location-dot"></i> Namakkal, India<br><br>
+                    <a href="https://github.com/Giri-05"><i class="fa-brands fa-github"></i> Github</a>
+                </address>
+            </div>
+    </footer>
+    </section>
+
+    <script>
+        const line = document.querySelector('.typing');
+        const letters = [...line.textContent];
+        line.textContent = "";
+
+        letters.forEach((letter, i) => {
+            const span = document.createElement('span');
+            span.textContent = letter;
+            span.style.animationDelay = `${i * 0.1}s`;
+            line.appendChild(span)
+        })
+    </script>
+</body>
+
+</html>
